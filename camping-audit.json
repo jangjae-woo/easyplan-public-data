@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T03:34:46.653Z",
+  "checkedAt": "2026-11-29T02:22:41.327Z",
   "excluded": [
     {
       "id": "7767",
@@ -650,20 +650,20 @@
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=238"
     },
     {
-      "id": "1507",
-      "title": "산우물쉼터캠핑장",
-      "address": "경기도 안성시 양성면 산정산우물길 172-16",
-      "registered": true,
-      "closed": true,
-      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=1507"
-    },
-    {
       "id": "100245",
       "title": "남해 힐링국민여가캠핑장",
       "address": "경상남도 남해군 이동면 성남로 79-14",
       "registered": true,
       "closed": true,
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=100245"
+    },
+    {
+      "id": "1507",
+      "title": "산우물쉼터캠핑장",
+      "address": "경기도 안성시 양성면 산정산우물길 172-16",
+      "registered": true,
+      "closed": true,
+      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=1507"
     },
     {
       "id": "2865",
@@ -778,20 +778,20 @@
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=132"
     },
     {
-      "id": "7165",
-      "title": "솔밭야영장",
-      "address": "강원특별자치도 인제군 북면 용대리 1828-1",
-      "registered": true,
-      "closed": true,
-      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=7165"
-    },
-    {
       "id": "2709",
       "title": "원삼오토캠핑장",
       "address": "경기도 용인시 처인구 원삼면 문촌로 174",
       "registered": true,
       "closed": true,
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=2709"
+    },
+    {
+      "id": "7165",
+      "title": "솔밭야영장",
+      "address": "강원특별자치도 인제군 북면 용대리 1828-1",
+      "registered": true,
+      "closed": true,
+      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=7165"
     },
     {
       "id": "1706",
@@ -1458,20 +1458,20 @@
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=2729"
     },
     {
-      "id": "7383",
-      "title": "청풍명월",
-      "address": "강원특별자치도 영월군 무릉도원면 도원운학로 591",
-      "registered": true,
-      "closed": true,
-      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=7383"
-    },
-    {
       "id": "2695",
       "title": "정선골민박캠핑장",
       "address": "강원특별자치도 정선군 남면 광락로 643",
       "registered": true,
       "closed": true,
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=2695"
+    },
+    {
+      "id": "7383",
+      "title": "청풍명월",
+      "address": "강원특별자치도 영월군 무릉도원면 도원운학로 591",
+      "registered": true,
+      "closed": true,
+      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=7383"
     },
     {
       "id": "1282",
@@ -1506,20 +1506,20 @@
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=1258"
     },
     {
-      "id": "7498",
-      "title": "합천은하수글램핑&카라반",
-      "address": "경상남도 합천군 용주면 고품길 42",
-      "registered": true,
-      "closed": true,
-      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=7498"
-    },
-    {
       "id": "7484",
       "title": "무학봉 야영장",
       "address": "경상북도 봉화군 소천면 현동리 702-11",
       "registered": true,
       "closed": true,
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=7484"
+    },
+    {
+      "id": "7498",
+      "title": "합천은하수글램핑&카라반",
+      "address": "경상남도 합천군 용주면 고품길 42",
+      "registered": true,
+      "closed": true,
+      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=7498"
     },
     {
       "id": "7515",
@@ -2234,14 +2234,6 @@
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=8158"
     },
     {
-      "id": "100840",
-      "title": "메아리 캠핑장",
-      "address": "전남광주통합특별시 광양시 다압면 대청길 40",
-      "registered": true,
-      "closed": true,
-      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=100840"
-    },
-    {
       "id": "100669",
       "title": "주암2123",
       "address": "울산광역시 울주군 상북면 배내주암길 56-1",
@@ -2256,6 +2248,14 @@
       "registered": true,
       "closed": true,
       "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=100445"
+    },
+    {
+      "id": "100840",
+      "title": "메아리 캠핑장",
+      "address": "전남광주통합특별시 광양시 다압면 대청길 40",
+      "registered": true,
+      "closed": true,
+      "url": "https://gocamping.or.kr/bsite/camp/info/read.do?c_no=100840"
     },
     {
       "id": "100524",
@@ -2902,753 +2902,438 @@
       "reason": "국내 좌표 확인 실패"
     },
     {
-      "id": "1357",
-      "title": "병목안캠핑장",
+      "id": "2413",
+      "title": "용추자연휴양림야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7426",
-      "title": "수류산골야영장",
+      "id": "462",
+      "title": "금대자동차야영장(치악산국립공원)",
       "reason": "HTTP 429"
     },
     {
-      "id": "3465",
-      "title": "해오름 관광농원",
+      "id": "7143",
+      "title": "메타파크",
       "reason": "HTTP 429"
     },
     {
-      "id": "2373",
-      "title": "용두해수욕장 숲속야영장",
+      "id": "975",
+      "title": "로코코캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1272",
-      "title": "백야자연휴양림 오토캠핑장",
+      "id": "931",
+      "title": "들음카라반 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7236",
-      "title": "휴앤락 관광농원",
+      "id": "7182",
+      "title": "연미향마을캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2956",
-      "title": "청화산캠프 관광농원",
+      "id": "7013",
+      "title": "아프리카예술박물관 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2758",
-      "title": "주문진글램핑 오토캠핑장",
+      "id": "2264",
+      "title": "예손농원캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7287",
-      "title": "궁농오토캠핑장",
+      "id": "7770",
+      "title": "소회산리멍우리협곡관광농원(캠핑장)",
       "reason": "HTTP 429"
     },
     {
-      "id": "2218",
-      "title": "영덕 칠보산 오토캠핑장",
+      "id": "6988",
+      "title": "바다의 별 관광농원",
       "reason": "HTTP 429"
     },
     {
-      "id": "7210",
-      "title": "추월산골드캠핑장",
+      "id": "7216",
+      "title": "유토피아 힐링 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "6991",
-      "title": "백담고을캠핑장",
+      "id": "8194",
+      "title": "보성 지중해 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1032",
-      "title": "만정 캠핑장",
+      "id": "2732",
+      "title": "제천 하늘뜨레 서울캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1370",
-      "title": "보성드림캠핑장",
+      "id": "3384",
+      "title": "학가산우래자연휴양림 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1898",
-      "title": "승봉도 캠핑장",
+      "id": "2216",
+      "title": "김포캠핑파크 주식회사",
       "reason": "HTTP 429"
     },
     {
-      "id": "1134",
-      "title": "문복산 캠핑장",
+      "id": "7653",
+      "title": "방길낚시캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1479",
-      "title": "산내별빛오토캠핑장",
+      "id": "402",
+      "title": "국립회문산자연휴양림",
       "reason": "HTTP 429"
     },
     {
-      "id": "1295",
-      "title": "벌곡오토캠핑장",
+      "id": "3055",
+      "title": "캠프오후4시",
       "reason": "HTTP 429"
     },
     {
-      "id": "7053",
-      "title": "주노글램핑 인 광주",
+      "id": "1830",
+      "title": "수산아카데미 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "597",
-      "title": "너와두리농촌캠핑장",
+      "id": "1448",
+      "title": "비학농원캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "222",
-      "title": "강화카라반캠핑장",
+      "id": "2425",
+      "title": "아롱별 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2997",
-      "title": "충주 루루네 오토캠핑장",
+      "id": "2519",
+      "title": "유식물원 관광농원",
       "reason": "HTTP 429"
     },
     {
-      "id": "3598",
-      "title": "휴리조트 캠핑장",
+      "id": "3290",
+      "title": "폭포가 있는 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3416",
-      "title": "한스캠핑장",
+      "id": "3478",
+      "title": "햇솔오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "853",
-      "title": "돌담캠핑장",
+      "id": "596",
+      "title": "너와나 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2207",
-      "title": "연풍연가캠핑장",
+      "id": "236",
+      "title": "계림정야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2856",
-      "title": "천등산캠핑장",
+      "id": "1774",
+      "title": "솔봉계곡쉼터야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7798",
-      "title": "루파니애견캠핑장",
+      "id": "7706",
+      "title": "영암 글램핑 휴게소",
       "reason": "HTTP 429"
     },
     {
-      "id": "1194",
-      "title": "밀양스쿨오토캠핑장",
+      "id": "7200",
+      "title": "가평 풀문캠핑앤글램핑리조트",
       "reason": "HTTP 429"
     },
     {
-      "id": "1581",
-      "title": "상주보 캠프존 휴",
+      "id": "1551",
+      "title": "삼산야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3098",
-      "title": "코끼리관광농원",
+      "id": "7214",
+      "title": "캠핑어클락",
       "reason": "HTTP 429"
     },
     {
-      "id": "1220",
-      "title": "반디캠프",
+      "id": "7578",
+      "title": "별곰 캠핑힐",
       "reason": "HTTP 429"
     },
     {
-      "id": "2393",
-      "title": "용인 미르힐",
+      "id": "1631",
+      "title": "파인트리글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "7208",
-      "title": "주작산 별소리캠핑장",
+      "id": "3417",
+      "title": "한실관광농원 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1208",
-      "title": "바라산자연휴양림 야영장",
+      "id": "7694",
+      "title": "블루문캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7635",
-      "title": "산중호걸 글램핑",
+      "id": "3157",
+      "title": "토함산자연휴양림",
       "reason": "HTTP 429"
     },
     {
-      "id": "2891",
-      "title": "지오 캠핑장",
+      "id": "1666",
+      "title": "설매재 자연휴양림 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2078",
-      "title": "양주산막골캠핑장",
+      "id": "1653",
+      "title": "선녀와 나무꾼 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3022",
-      "title": "칡소폭포 캠핑장",
+      "id": "3025",
+      "title": "카라반 르 몽드",
       "reason": "HTTP 429"
     },
     {
-      "id": "1703",
-      "title": "소금강마을에코센터 오토캠핑장",
+      "id": "1563",
+      "title": "삼화힐링타운캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "821",
-      "title": "덤바위 캠핑장",
+      "id": "7765",
+      "title": "에버그린 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1741",
-      "title": "속리산알프스야영장",
+      "id": "1554",
+      "title": "삼원레져타운",
       "reason": "HTTP 429"
     },
     {
-      "id": "2969",
-      "title": "초평밤나무",
+      "id": "100434",
+      "title": "홀통183 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "512",
-      "title": "깊이울 달빛 캠핑장",
+      "id": "71",
+      "title": "가루실 캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "1245",
-      "title": "국립방태산자연휴양림",
+      "id": "7632",
+      "title": "범화권역 글램핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "592",
-      "title": "내평계곡캠핑장",
+      "id": "1454",
+      "title": "사과향기캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3392",
-      "title": "학암포퍼스트카라반글램핑캠핑장",
+      "id": "370",
+      "title": "구수곡 자연휴양림",
       "reason": "HTTP 429"
     },
     {
-      "id": "3164",
-      "title": "통영캠핑스토리",
+      "id": "2266",
+      "title": "예원캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1633",
-      "title": "서포리 관광지 오토캠핑장",
+      "id": "1622",
+      "title": "서울대공원야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3588",
-      "title": "횡성산울림오토캠핑장",
+      "id": "7209",
+      "title": "주작산자연휴양림",
       "reason": "HTTP 429"
     },
     {
-      "id": "7467",
-      "title": "경주 더숲 관광농원",
+      "id": "343",
+      "title": "교래생태체험장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100139",
-      "title": "지리산365오토캠핑,펜션",
+      "id": "7316",
+      "title": "해오름 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1471",
-      "title": "산과별 관광농원",
+      "id": "1410",
+      "title": "부재산방 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7249",
-      "title": "괴강관광농원캠핑장",
+      "id": "309",
+      "title": "공작산계곡 오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2621",
-      "title": "자연속 캠핑장",
+      "id": "100070",
+      "title": "신두57글램핑&빌리지",
       "reason": "HTTP 429"
     },
     {
-      "id": "3354",
-      "title": "하늘야영장",
+      "id": "1499",
+      "title": "별빛캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7545",
-      "title": "수덕 캠핑장",
+      "id": "7040",
+      "title": "의령나루캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "7893",
-      "title": "세울터 오토캠핑장 & 펜션",
+      "id": "3149",
+      "title": "엉클캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2905",
-      "title": "청량산 나무네 숲 캠핑",
+      "id": "2786",
+      "title": "중앙솔밭캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7172",
-      "title": "씨밀레자연관광농원",
+      "id": "2418",
+      "title": "우니메이카홍천본점",
       "reason": "HTTP 429"
     },
     {
-      "id": "7151",
-      "title": "포천 백운힐링캠핑장",
+      "id": "7807",
+      "title": "화기애애 단풍 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3045",
-      "title": "캠프 예그리나",
+      "id": "1654",
+      "title": "선녀와나무꾼",
       "reason": "HTTP 429"
     },
     {
-      "id": "2753",
-      "title": "새연리조트 포천점",
+      "id": "2990",
+      "title": "춘천숲자연휴양림",
       "reason": "HTTP 429"
     },
     {
-      "id": "2800",
-      "title": "지내울 야영장",
+      "id": "2811",
+      "title": "지리산 산내들 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2272",
-      "title": "옛서당캠핑농원",
+      "id": "3581",
+      "title": "황학동캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2483",
-      "title": "월성 산아래 글램핑",
+      "id": "3115",
+      "title": "클럽프리모",
       "reason": "HTTP 429"
     },
     {
-      "id": "3361",
-      "title": "하마캠핑장",
+      "id": "7120",
+      "title": "궁지골 농원",
       "reason": "HTTP 429"
     },
     {
-      "id": "100799",
-      "title": "서초바글(바베큐글램핑)",
+      "id": "1327",
+      "title": "별마로빌리지캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "944",
-      "title": "또올래캠핑장",
+      "id": "2054",
+      "title": "얏호캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7241",
-      "title": "더포레스트 연지곤지점",
+      "id": "6947",
+      "title": "캠프통 아일랜드",
       "reason": "HTTP 429"
     },
     {
-      "id": "361",
-      "title": "구만산장 캠핑장",
+      "id": "1827",
+      "title": "수목화 송정마을 오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1949",
-      "title": "씨앗골캠핑장",
+      "id": "480",
+      "title": "금오산 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "123",
-      "title": "흑석산 자연휴양림",
+      "id": "3319",
+      "title": "엘마르캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7253",
-      "title": "베스트필드",
+      "id": "7117",
+      "title": "곤달비캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "7171",
-      "title": "싱글벙글캠핑장",
+      "id": "3227",
+      "title": "페리오캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7080",
-      "title": "팔현야영장",
+      "id": "2534",
+      "title": "은사시캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1237",
-      "title": "밤소리관광농원",
+      "id": "7193",
+      "title": "유명산라온캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2541",
-      "title": "은해로운 캠핑장",
+      "id": "2885",
+      "title": "청광새들녘영농조합법인야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2254",
-      "title": "영학관광농원야영장",
+      "id": "7812",
+      "title": "산소파크 글램핑 청송오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "625",
-      "title": "농어바위캠핑장",
+      "id": "7636",
+      "title": "용소캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7567",
-      "title": "물동네 힐링 야영장",
+      "id": "7438",
+      "title": "하늘나리 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1192",
-      "title": "밀양사계절야영장",
+      "id": "3035",
+      "title": "캄파슬로우",
       "reason": "HTTP 429"
     },
     {
-      "id": "7648",
-      "title": "토일관광농원",
+      "id": "7884",
+      "title": "영월아트앤캠프장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3429",
-      "title": "한티별빛아래관광농원 야영장",
+      "id": "7790",
+      "title": "가온빌리지",
       "reason": "HTTP 429"
     },
     {
-      "id": "1854",
-      "title": "숲들내캠핑장",
+      "id": "814",
+      "title": "무주눈꽃 덕유캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "1115",
-      "title": "무주수목원캠핑장",
+      "id": "7650",
+      "title": "맑은물소리캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "400",
-      "title": "칠보산자연휴양림야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7068",
-      "title": "칠선계곡글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1066",
-      "title": "명학산 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1159",
-      "title": "물안개 오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "214",
-      "title": "경주 힐링캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "328",
-      "title": "광릉솔개캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "692",
-      "title": "달과별 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7131",
-      "title": "단풍숲캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2659",
-      "title": "누리파크 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2554",
-      "title": "이안숲속오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7634",
-      "title": "오시유",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3602",
-      "title": "휴파크(홍길동테마파크 자동차야영장)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "930",
-      "title": "들소리 키즈 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1482",
-      "title": "원주산노리 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2783",
-      "title": "중바위캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "565",
-      "title": "남원 자연휴양림",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7778",
-      "title": "포항국민여가캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1755",
-      "title": "솔바다 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2245",
-      "title": "영주시 소백산역 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "881",
-      "title": "동산포 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7556",
-      "title": "아르보리아파크 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "766",
-      "title": "대장경오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "8019",
-      "title": "나주 죽산보 오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2131",
-      "title": "엉클캠프(UNCLE CAMP)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7230",
-      "title": "하늘땅별땅 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "635",
-      "title": "라군하우스",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "6838",
-      "title": "수리덤 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3222",
-      "title": "패밀리오토캠핑장(한국전통문화체험학교)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3628",
-      "title": "힐링파크",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2235",
-      "title": "영월천문대 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2485",
-      "title": "월악 한울캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7124",
-      "title": "내소힐링캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7758",
-      "title": "문앤스타 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1916",
-      "title": "국립신불산폭포자연휴양림",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3440",
-      "title": "합천글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2782",
-      "title": "국립자연휴양림관리소(중미산자연휴양림)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7166",
-      "title": "솔섬오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1483",
-      "title": "산들래 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3339",
-      "title": "하늘구름길 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "531",
-      "title": "양평꿈의글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7217",
-      "title": "티앤(TN) 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "619",
-      "title": "논산 탑정호글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "673",
-      "title": "다온",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "375",
-      "title": "카라반2696",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7157",
-      "title": "보리산캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1182",
-      "title": "민들레동산 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7229",
-      "title": "하늘계곡캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1982",
-      "title": "아버지의숲 산정캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2121",
-      "title": "얼음골까투리 펜션&캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1356",
-      "title": "비토애 럭셔리 글램핑 산청점",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7443",
-      "title": "캠핑아이",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "964",
-      "title": "반려견호텔 랩도그빌",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7067",
-      "title": "치인야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "56",
-      "title": "THATS CAMPING 횡성자연휴양림야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7125",
-      "title": "네스트캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7028",
-      "title": "연몽캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7100",
-      "title": "힐링아일랜드 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3545",
-      "title": "화강 수변 오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3317",
-      "title": "프라임캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1501",
-      "title": "아스트로마스 캠핑랜드",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "734",
-      "title": "대둔산 그린시티 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1997",
-      "title": "아우라지관광지",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2367",
-      "title": "용골송어와 캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7879",
-      "title": "구곡폭포 국민여가 캠핑장",
+      "id": "2301",
+      "title": "선녀와 나무꾼",
       "reason": "HTTP 429"
     },
     {
@@ -3657,458 +3342,248 @@
       "reason": "국내 좌표 확인 실패"
     },
     {
-      "id": "3457",
-      "title": "해밀캠핑장",
+      "id": "7883",
+      "title": "군위전투전승기념공원 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100528",
-      "title": "월아산 자연휴양림",
+      "id": "7136",
+      "title": "들꽃여울캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100737",
-      "title": "고흥만 수변노을공원 오토캠핑장",
+      "id": "555",
+      "title": "남강 캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "3293",
-      "title": "폴라리스야영장",
+      "id": "3258",
+      "title": "포시즌",
       "reason": "HTTP 429"
     },
     {
-      "id": "1151",
-      "title": "물꽃 캠핑장",
+      "id": "2823",
+      "title": "진경원 민박캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2168",
-      "title": "여우가달을사랑할때",
+      "id": "2312",
+      "title": "오크힐글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "7757",
-      "title": "가야산오토캠핑장",
+      "id": "7322",
+      "title": "작은쉼터야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "6788",
-      "title": "리프레쉬 캠핑장",
+      "id": "3064",
+      "title": "캠핑 뜨락 오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100147",
-      "title": "아우내 관광농원",
+      "id": "7740",
+      "title": "더캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "2700",
-      "title": "정양레포츠공원 오토캠핑장",
+      "id": "227",
+      "title": "계곡과소나무 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2147",
-      "title": "에이원 글램핑",
+      "id": "3348",
+      "title": "하늘빛계곡야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "399",
-      "title": "국립청옥산자연휴양림제1야영장",
+      "id": "2529",
+      "title": "융프라우캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2009",
-      "title": "아트인아일랜드야영장",
+      "id": "6748",
+      "title": "금물산하늘소캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "342",
-      "title": "교동아일랜드",
+      "id": "1221",
+      "title": "반디하우스캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1380",
-      "title": "봉봉캠핑장",
+      "id": "1250",
+      "title": "배너미오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1369",
-      "title": "보보스캇 캠핑장",
+      "id": "2161",
+      "title": "삼척엘림캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3450",
-      "title": "해담구룡령 야영장",
+      "id": "2494",
+      "title": "월악오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3314",
-      "title": "풍성채",
+      "id": "456",
+      "title": "금광관광농원 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7561",
-      "title": "와우파크",
+      "id": "1621",
+      "title": "서울 YMCA 다락원 캠프장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3391",
-      "title": "학마을캠프장(농업회사법인)",
+      "id": "2933",
+      "title": "청옥산깨비마을 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "428",
-      "title": "그루터기캠핑장",
+      "id": "7470",
+      "title": "소백산 꽃가람야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7181",
-      "title": "에이스카라반",
+      "id": "7268",
+      "title": "홍천강 자라바위 오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1759",
-      "title": "솔바람오토캠핑장",
+      "id": "1488",
+      "title": "산마루캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2280",
-      "title": "진부(오대산)관광농원",
+      "id": "1580",
+      "title": "우산캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3148",
-      "title": "테르메덴",
+      "id": "73",
+      "title": "가리산자연휴양림 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "444",
-      "title": "판앤팜 치유정원",
+      "id": "2411",
+      "title": "용추그린하우스",
       "reason": "HTTP 429"
     },
     {
-      "id": "125",
-      "title": "클럽프라비다",
+      "id": "100206",
+      "title": "경상북도교육청김천오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7826",
-      "title": "연천 전곡리유적 구석기 체험숲",
+      "id": "7606",
+      "title": "소풍 스테이",
       "reason": "HTTP 429"
     },
     {
-      "id": "1222",
-      "title": "반딧골캠핑장",
+      "id": "7909",
+      "title": "보성강 용정권역 어울마당 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3150",
-      "title": "텐타우스",
+      "id": "7049",
+      "title": "제천 명암 오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1925",
-      "title": "신화가족목공체험 캠핑소",
+      "id": "7644",
+      "title": "어거스트캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100212",
-      "title": "밀양 도깨비방망이 캠핑장",
+      "id": "8096",
+      "title": "매물도야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1988",
-      "title": "아빠의 캠핑장",
+      "id": "3072",
+      "title": "캠핑라운지 2호점",
       "reason": "HTTP 429"
     },
     {
-      "id": "6948",
-      "title": "평창 반딧불캠핑장",
+      "id": "7046",
+      "title": "정원캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100237",
-      "title": "강변글램핑",
+      "id": "7577",
+      "title": "어망골 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100033",
-      "title": "자작도캠핑장",
+      "id": "391",
+      "title": "국립삼봉자연휴양림 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7247",
-      "title": "청포대숲속야영장",
+      "id": "6966",
+      "title": "뉴힐링캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "2155",
-      "title": "에코유 캠핑장",
+      "id": "719",
+      "title": "대가야역사테마관광지 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "904",
-      "title": "두리캠핑장",
+      "id": "1592",
+      "title": "샘골솔밭야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "358",
-      "title": "구마이오토캠핑장",
+      "id": "7186",
+      "title": "올래 캠핑장, 펜션",
       "reason": "HTTP 429"
     },
     {
-      "id": "7627",
-      "title": "노마드 카라반",
+      "id": "2733",
+      "title": "제천모드니애캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7562",
-      "title": "팜스토리",
+      "id": "3511",
+      "title": "호반 캠핑장 & 글램핑 카라반 춘천점",
       "reason": "HTTP 429"
     },
     {
-      "id": "965",
-      "title": "러브팜캠핑장",
+      "id": "663",
+      "title": "다람쥐쉼터야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1796",
-      "title": "송정 자연휴양림",
+      "id": "2614",
+      "title": "잉카마야박물관 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "8020",
-      "title": "청풍호반 오토캠핑장",
+      "id": "37",
+      "title": "CLUB 596",
       "reason": "HTTP 429"
     },
     {
-      "id": "797",
-      "title": "스테리움 제천",
+      "id": "1562",
+      "title": "삼화리 동광 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2651",
-      "title": "장남동산농원",
+      "id": "7444",
+      "title": "솔내음 물댄동산 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7085",
-      "title": "푸른고래 카라반 캠핑",
+      "id": "7220",
+      "title": "팡팡캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "8123",
-      "title": "캠프오슬로",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2482",
-      "title": "월선캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7631",
-      "title": "프렌즈캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2412",
-      "title": "용추돌모리캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3520",
-      "title": "호식이 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1318",
-      "title": "별고을오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3160",
-      "title": "통고산 자연휴양림야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2363",
-      "title": "요기는캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2632",
-      "title": "자일랜드",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2230",
-      "title": "영월 외룡 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "627",
-      "title": "봉산극기체험센터캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2735",
-      "title": "제천옛날학교캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "8068",
-      "title": "은지가족야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1413",
-      "title": "북캠프 주식회사",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "100126",
-      "title": "수리바위 캠핑정원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7431",
-      "title": "옥수골계곡펜션야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7126",
-      "title": "녹천캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7906",
-      "title": "풀무산 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7491",
-      "title": "남해 더왕 글램핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3461",
-      "title": "해솔캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7607",
-      "title": "삿갓펜션 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1270",
-      "title": "백산금빛캠프장(백산두례영농조합법인)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "703",
-      "title": "달자캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "129",
-      "title": "갈기산 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "8214",
-      "title": "천안밤나무골가족캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1955",
-      "title": "아날로거 무릉도원점",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3205",
-      "title": "팔봉글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3071",
-      "title": "캠핑라운드",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "100874",
-      "title": "전주 아중호수 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "8195",
-      "title": "낭도야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "3470",
-      "title": "해지개캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1503",
-      "title": "산여울캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7481",
-      "title": "농업회사법인 오송 주식회사",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7823",
-      "title": "양주그린캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "8052",
-      "title": "크로바야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7245",
-      "title": "솔내음 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2692",
-      "title": "정든 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "8017",
-      "title": "바람부리 별밤 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7405",
-      "title": "개차반캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1453",
-      "title": "사과랑 농어촌관광농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1572",
-      "title": "상순네 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "1648",
-      "title": "조각가 박시동 미술관",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "8213",
-      "title": "무안 낙지공원 노을길 야영장",
+      "id": "1121",
+      "title": "무창포카라반파크",
       "reason": "HTTP 429"
     },
     {
@@ -4117,378 +3592,2513 @@
       "reason": "국내 좌표 확인 실패"
     },
     {
-      "id": "7027",
-      "title": "왕피천관광농원",
+      "id": "8061",
+      "title": "힐링오름캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "8151",
-      "title": "달빛담은캠핑장",
+      "id": "100015",
+      "title": "더예감스테이",
       "reason": "HTTP 429"
     },
     {
-      "id": "7114",
-      "title": "가평카라반캠핑농원",
+      "id": "8070",
+      "title": "미시령 별이내린 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1557",
-      "title": "삼정오토캠핑장",
+      "id": "100250",
+      "title": "매향 오토 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1477",
-      "title": "산내들캠핑",
+      "id": "7943",
+      "title": "팔봉참살이오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1028",
-      "title": "만리포미소카라반캠핑장",
+      "id": "1569",
+      "title": "상상글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "3458",
-      "title": "해바라기 캠핑장",
+      "id": "647",
+      "title": "늘푸른 관광농원",
       "reason": "HTTP 429"
     },
     {
-      "id": "3580",
-      "title": "황토와 통나무 캠핑장",
+      "id": "3067",
+      "title": "캠핑494",
       "reason": "HTTP 429"
     },
     {
-      "id": "1674",
-      "title": "섬지골 캠핑장",
+      "id": "7892",
+      "title": "선라이즈글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "7082",
-      "title": "펜션600 캠핑장",
+      "id": "8009",
+      "title": "산청펫글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "3472",
-      "title": "해피캠핑장",
+      "id": "7952",
+      "title": "글렌 252",
       "reason": "HTTP 429"
     },
     {
-      "id": "1306",
-      "title": "남이섬베스트카라반글램핑",
+      "id": "604",
+      "title": "노르딕 민박",
       "reason": "HTTP 429"
     },
     {
-      "id": "3496",
-      "title": "헤밍웨이 글램핑",
+      "id": "8141",
+      "title": "내를 건너서 숲으로 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3482",
-      "title": "행복숲체험원 오토캠핑장",
+      "id": "7266",
+      "title": "숲속의야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1427",
-      "title": "불정 자연휴양림",
+      "id": "1586",
+      "title": "새들펜션가든 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100244",
-      "title": "폴라데이 캠핑장",
+      "id": "101006",
+      "title": "600마지기 가는길 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2224",
-      "title": "영우네 농어촌 관광농원",
+      "id": "1206",
+      "title": "바다여행파크캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3034",
-      "title": "케이 캠핑장(K캠핑장)",
+      "id": "100405",
+      "title": "우니메이카 강화점",
       "reason": "HTTP 429"
     },
     {
-      "id": "7106",
-      "title": "포세이돈",
+      "id": "100643",
+      "title": "서천 국민여가 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7403",
-      "title": "나드리 캠핑장",
+      "id": "8152",
+      "title": "계곡 좋은 펜션 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7502",
-      "title": "양주 탑 관광농원 글램핑장",
+      "id": "100106",
+      "title": "속리산 시어동 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2774",
-      "title": "죽도야영체험장",
+      "id": "100061",
+      "title": "서리실 힐링 가족캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "8173",
-      "title": "탄금호 야영장",
+      "id": "3544",
+      "title": "홍천와캠핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "100032",
-      "title": "캠핑느루",
+      "id": "8073",
+      "title": "파인트리캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2278",
-      "title": "오글오글오토캠핑장",
+      "id": "7838",
+      "title": "가족캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2771",
-      "title": "주천강 자연휴양림",
+      "id": "100427",
+      "title": "산달바다 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3307",
-      "title": "푸른숲캠핑장",
+      "id": "8011",
+      "title": "아우노펠리스",
       "reason": "HTTP 429"
     },
     {
-      "id": "7359",
-      "title": "홍천 어울림 글램핑",
+      "id": "8076",
+      "title": "무릉관광농원",
       "reason": "HTTP 429"
     },
     {
-      "id": "7880",
-      "title": "가평밸리캠핑파크",
+      "id": "1705",
+      "title": "소나무캠핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "1283",
-      "title": "백운산체험농장",
+      "id": "8212",
+      "title": "우니메이카(연천점)",
       "reason": "HTTP 429"
     },
     {
-      "id": "7955",
-      "title": "돈내미농장",
+      "id": "7465",
+      "title": "인디에어 글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "1957",
-      "title": "아날로그데이",
+      "id": "3092",
+      "title": "캠핑하는 집",
       "reason": "HTTP 429"
     },
     {
-      "id": "6810",
-      "title": "별빛마을",
+      "id": "7752",
+      "title": "채송화글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "7959",
-      "title": "별똥별글램핑&카라반",
+      "id": "100303",
+      "title": "엄둔밸리 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7488",
-      "title": "캠프라임",
+      "id": "7890",
+      "title": "무주 별빛 카라반",
       "reason": "HTTP 429"
     },
     {
-      "id": "7996",
-      "title": "산타캠핑장",
+      "id": "7478",
+      "title": "소망캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7973",
-      "title": "영월한반도캠핑장",
+      "id": "8077",
+      "title": "솔밭캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1178",
-      "title": "미소가든펜션야영장",
+      "id": "1027",
+      "title": "만리포몰디브",
       "reason": "HTTP 429"
     },
     {
-      "id": "1332",
-      "title": "별밤글램핑",
+      "id": "100003",
+      "title": "우니메이카 태안점",
       "reason": "HTTP 429"
     },
     {
-      "id": "7202",
-      "title": "황정민 글램핑",
+      "id": "100450",
+      "title": "상동 장산 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1655",
-      "title": "선달산계곡캠핑장",
+      "id": "100452",
+      "title": "캠핑드림캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100117",
-      "title": "별밤캠핑장",
+      "id": "7369",
+      "title": "몬테리오",
       "reason": "HTTP 429"
     },
     {
-      "id": "7818",
-      "title": "마의태자캠핑장",
+      "id": "100083",
+      "title": "파인벨리펜션 글램핑 2호점",
       "reason": "HTTP 429"
     },
     {
-      "id": "284",
-      "title": "고향펜션캠핑",
+      "id": "7912",
+      "title": "숲속야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2210",
-      "title": "더열린캠핑장",
+      "id": "7094",
+      "title": "헬로 카라반",
       "reason": "HTTP 429"
     },
     {
-      "id": "526",
-      "title": "꿈꾸는 시계",
+      "id": "670",
+      "title": "다볼펜션",
       "reason": "HTTP 429"
     },
     {
-      "id": "1480",
-      "title": "산내편안관광농원",
+      "id": "8160",
+      "title": "가반나야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7437",
-      "title": "라온야영장",
+      "id": "100008",
+      "title": "림스 글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "7645",
-      "title": "오하브글램핑",
+      "id": "101331",
+      "title": "선택적고립캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "897",
-      "title": "동화카라반캠핑장",
+      "id": "7270",
+      "title": "여울소리",
       "reason": "HTTP 429"
     },
     {
-      "id": "7727",
-      "title": "자연에 머물다",
+      "id": "100112",
+      "title": "스타밸리캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "8079",
-      "title": "바다야 놀자",
+      "id": "8154",
+      "title": "파머스글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "7903",
-      "title": "멍글멍글 펫 글램핑(주)",
+      "id": "7375",
+      "title": "동당미펜션 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "798",
-      "title": "더하루야영장",
+      "id": "8035",
+      "title": "시골학교캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "8209",
-      "title": "연천미라클타운",
+      "id": "7093",
+      "title": "행복나드리야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7024",
-      "title": "오름새",
+      "id": "100459",
+      "title": "화왕산오토캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7223",
-      "title": "포시즌캠핑장",
+      "id": "100504",
+      "title": "은성낚시공원캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "100075",
-      "title": "남해금산오토캠핑장",
+      "id": "100124",
+      "title": "느루 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "1303",
-      "title": "법흥 캠핑장",
+      "id": "7363",
+      "title": "가람 캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "3352",
-      "title": "하늘아래첫동네캠핑장",
+      "id": "100271",
+      "title": "진천포레스트캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7358",
-      "title": "속초 밤하늘글램핑",
+      "id": "8034",
+      "title": "우니메이카 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "2199",
-      "title": "연천 한여울팜파크 글램핑장",
+      "id": "100004",
+      "title": "뇌운계곡글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "7975",
-      "title": "양평카라반파파",
+      "id": "7552",
+      "title": "별빛마루 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "8087",
-      "title": "팔공산 야영장",
+      "id": "100120",
+      "title": "캠프파크 자동차 야영장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7095",
-      "title": "홀스킹덤 팜스테이",
+      "id": "100136",
+      "title": "노문 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7965",
-      "title": "몽골캠핑장",
+      "id": "1879",
+      "title": "쉼표",
       "reason": "HTTP 429"
     },
     {
-      "id": "100545",
-      "title": "버드글램핑",
+      "id": "7269",
+      "title": "슬로우캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "7716",
-      "title": "선인장",
+      "id": "6736",
+      "title": "고멧 캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "3634",
-      "title": "힐스톤 캠핑장",
+      "id": "100222",
+      "title": "우니메이카 안동점",
       "reason": "HTTP 429"
     },
     {
-      "id": "7974",
-      "title": "범도아리아글램핑",
+      "id": "7460",
+      "title": "토함산 락 글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "6829",
-      "title": "서후리캠핑장",
+      "id": "100675",
+      "title": "을수골 별빛계곡",
       "reason": "HTTP 429"
     },
     {
-      "id": "2420",
-      "title": "우리 캠핑장",
+      "id": "8179",
+      "title": "몽산포감성캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7970",
-      "title": "멍우리협곡관광농원(한탄강둘레길캠핑장)",
+      "id": "3624",
+      "title": "힐링캠프",
       "reason": "HTTP 429"
     },
     {
-      "id": "121",
-      "title": "숨쉬는고래",
+      "id": "7979",
+      "title": "천보wellness캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "7738",
-      "title": "집다리캠핑장",
+      "id": "100351",
+      "title": "엉클킴스 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101214",
+      "title": "캠프다온",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7908",
+      "title": "아라미르글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7373",
+      "title": "나우캠핑장관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "2549",
+      "title": "이동계곡 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8210",
+      "title": "토리글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100308",
+      "title": "지맨 카라반파크",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8032",
+      "title": "약사밤나무집 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7918",
+      "title": "귀촌 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100198",
+      "title": "오아시스정글",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7554",
+      "title": "젤루느린 달팽이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7900",
+      "title": "아레나글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100473",
+      "title": "노을숲캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "1961",
+      "title": "아델리아글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "1425",
+      "title": "불루캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100544",
+      "title": "꿈꾸는바다캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100114",
+      "title": "천지 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100021",
+      "title": "밤벌캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8164",
+      "title": "보라보라카라반 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "3219",
+      "title": "팜핑제주",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101095",
+      "title": "오오유맨손캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8083",
+      "title": "수입리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8103",
+      "title": "경주시종합자원화단지 별빛카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "2149",
+      "title": "에코그린캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8196",
+      "title": "평암189캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8082",
+      "title": "우니메이카 고령점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100670",
+      "title": "라운드힐 905",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100172",
+      "title": "하비비캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100045",
+      "title": "읍내리 75-1 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100179",
+      "title": "영월가자 펜션&캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100224",
+      "title": "우니메이카 밀양점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100720",
+      "title": "유성야외바베큐 수피아",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7362",
+      "title": "홍천 무네미 별마루 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100218",
+      "title": "김천맑은계곡 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100240",
+      "title": "이숲e랜드 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8147",
+      "title": "웨이브 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8113",
+      "title": "아미캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7461",
+      "title": "사나래카라반캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100276",
+      "title": "청계호수 자작나무숲 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8044",
+      "title": "캠프 인디오",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100043",
+      "title": "백석탄골부리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100118",
+      "title": "동산오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7928",
+      "title": "하늘바다글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100953",
+      "title": "성수산 왕의숲 국민여가캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8162",
+      "title": "연종 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8199",
+      "title": "두루웰 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100223",
+      "title": "팔공 쉼터 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100273",
+      "title": "숲에안기다",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8193",
+      "title": "사르데냐 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100014",
+      "title": "센티마르 펜션 글램핑 캠핑장 2",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100322",
+      "title": "7BLOCK(세븐블럭)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7991",
+      "title": "수피아캠핑카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100009",
+      "title": "호미곶유니의바다 카라반캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100069",
+      "title": "메이플글램핑 1호점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100102",
+      "title": "오색 산새소리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100064",
+      "title": "노랑카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7964",
+      "title": "몽산포힐링캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7074",
+      "title": "토함산관광농원(캠프5)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8094",
+      "title": "쭌카라반 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8180",
+      "title": "오색허브농원 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100525",
+      "title": "소설악 가족 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "7972",
+      "title": "주식회사비브릿지레저산업",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8050",
+      "title": "무주 더 스위트 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8184",
+      "title": "운악산진우네캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8105",
+      "title": "돌담 캠핑&가든",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8130",
+      "title": "러빙네이쳐",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101086",
+      "title": "덕동리301캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100123",
+      "title": "아리아리 숲속의 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101207",
+      "title": "캠프랩",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100687",
+      "title": "상사호 오토 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100345",
+      "title": "고든남 글램핑 & 셀프바베큐",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100089",
+      "title": "백암온천마을 영농조합법인 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100071",
+      "title": "(주)더그린포천 농업회사법인(민트글램핑)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8053",
+      "title": "그레이스 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "8205",
+      "title": "꽃길글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101384",
+      "title": "인더풀 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100256",
+      "title": "우리오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100336",
+      "title": "안성 별숲 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101412",
+      "title": "백담계곡오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100255",
+      "title": "월명숲",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100467",
+      "title": "돌고래 오토 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100923",
+      "title": "푸르미르 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101062",
+      "title": "우니메이카 문경점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100185",
+      "title": "아름다운 농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101094",
+      "title": "별애드림 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100268",
+      "title": "더파인캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100808",
+      "title": "홍천태극캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100654",
+      "title": "딥포레스트캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100694",
+      "title": "태양&바다 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100666",
+      "title": "포레스트 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101172",
+      "title": "캠프 파지립",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101100",
+      "title": "힐링 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101618",
+      "title": "화성리프레시글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100313",
+      "title": "가평 오롯하다 풀글램핑 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101116",
+      "title": "팔현 캠핑1",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101105",
+      "title": "옥화 포시즌캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101224",
+      "title": "도시별장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101372",
+      "title": "가덕카라글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100870",
+      "title": "별이랑 달이랑 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100686",
+      "title": "자장캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100864",
+      "title": "라모스리조트&캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100474",
+      "title": "산중계곡캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101710",
+      "title": "덕적도 자연휴양림 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100703",
+      "title": "스톤브룩 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100602",
+      "title": "원탑캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100931",
+      "title": "서해랑83",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100239",
+      "title": "단아하우스",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101000",
+      "title": "디캠 고흥",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100546",
+      "title": "다올숲",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101030",
+      "title": "가자우리집",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101212",
+      "title": "옴니버스 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101411",
+      "title": "고릴라캠핑 in 속리산",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100855",
+      "title": "양지마을야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100744",
+      "title": "안면도힐링캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100770",
+      "title": "태봉왓",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100435",
+      "title": "하조스테이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100933",
+      "title": "원대리751 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101183",
+      "title": "너른뜰캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101163",
+      "title": "화순정원글램핑관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100688",
+      "title": "가평더캠프카라반글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100858",
+      "title": "경이궁 캠핑카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101059",
+      "title": "별빛사이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101281",
+      "title": "숲이야 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100831",
+      "title": "마루지 캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100697",
+      "title": "아라캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100449",
+      "title": "스페인마을 풀램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100849",
+      "title": "쿠나 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100730",
+      "title": "낭성 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100634",
+      "title": "캠프202",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100729",
+      "title": "레이크202 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100942",
+      "title": "서천 오션플레이스",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101117",
+      "title": "양명힐링캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100735",
+      "title": "별품은숲속",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100442",
+      "title": "지안힐링라운지",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100894",
+      "title": "포쉬카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100972",
+      "title": "까사스위스 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101011",
+      "title": "왜관 하이스트 글램핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100420",
+      "title": "히든캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101617",
+      "title": "다온숲 노을 캠핑정원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100584",
+      "title": "279캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100684",
+      "title": "태안노을과바다캠핑앤글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101514",
+      "title": "두물머리 IC 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100672",
+      "title": "아이월관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100853",
+      "title": "O2카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100788",
+      "title": "뉴얼리 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100645",
+      "title": "보리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100997",
+      "title": "가리왕산 정원 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100315",
+      "title": "별빛뜰애",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100996",
+      "title": "이밤에캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100624",
+      "title": "가네골농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101103",
+      "title": "벌곡 산속 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100839",
+      "title": "단양오지캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101228",
+      "title": "북분솔밭캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101376",
+      "title": "남해에코촌",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100612",
+      "title": "가야지캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100547",
+      "title": "캠프하다",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100609",
+      "title": "마의태자용소마을캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100752",
+      "title": "일랑일랑 애견캠핑 앤 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100846",
+      "title": "보니타 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101156",
+      "title": "파랑새 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100717",
+      "title": "대양 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100677",
+      "title": "캠핑중DOG",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100491",
+      "title": "캠핑힐(Camping hill)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101016",
+      "title": "가은달빛캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101125",
+      "title": "청풍레이크 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101098",
+      "title": "좋은하루캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101426",
+      "title": "양주 장흥 브이아이피 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101256",
+      "title": "미라마",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100860",
+      "title": "오션빌 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101139",
+      "title": "월강캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100754",
+      "title": "경안글로브",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100929",
+      "title": "레인보우캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100646",
+      "title": "디엠지라운지(DMZ LOUNGE)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100907",
+      "title": "리버사이드 영월(무릉점)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100262",
+      "title": "호랑이캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100586",
+      "title": "돌담숲",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100779",
+      "title": "정선 달별빛 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100823",
+      "title": "캠프봉봉",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100614",
+      "title": "(주)더술컴퍼니아카데미",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101071",
+      "title": "숲속에햇살캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101038",
+      "title": "초이스캠프앤카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100415",
+      "title": "메이플 글램핑 캠핑장 2호점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101126",
+      "title": "달멍 애견 풀빌라 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100618",
+      "title": "타이니포춘",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100888",
+      "title": "통영해뜰캠핑농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100910",
+      "title": "서운산캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100523",
+      "title": "노블레스 글렘핑 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100889",
+      "title": "청포대솔밭야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100995",
+      "title": "개울가에캠핑관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100595",
+      "title": "캠프위드펫&애견글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100985",
+      "title": "위고고 남해점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101017",
+      "title": "outside",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100462",
+      "title": "인디언숲 캠프닉",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101591",
+      "title": "파티엔 카라반 글램핑 펜션캠핑-충남서산태안점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101147",
+      "title": "예담가족캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100283",
+      "title": "리버앤캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100479",
+      "title": "리버파크 캠핑&글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101266",
+      "title": "단양 패러캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100772",
+      "title": "풍경캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101049",
+      "title": "농업회사법인 시즌온 주식회사",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100765",
+      "title": "굿나잇 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101465",
+      "title": "스테이네이처",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100937",
+      "title": "다올 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100302",
+      "title": "아린 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101978",
+      "title": "스노우피크 에버랜드 캠프필드",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101635",
+      "title": "금강호 국민여가 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100432",
+      "title": "무지개캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100149",
+      "title": "아메리카 RV CAMP PARK",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100526",
+      "title": "라온밸리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101341",
+      "title": "천안 D.D 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101085",
+      "title": "캠프공존",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101284",
+      "title": "호텔 라포레130 카라반 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100520",
+      "title": "소백산자연누리카라반야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100478",
+      "title": "라구나풀카라반글램핑&캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100829",
+      "title": "작가캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101060",
+      "title": "민트초코캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100375",
+      "title": "온드림캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101012",
+      "title": "스페이스 영덕",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101033",
+      "title": "더히로글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100661",
+      "title": "리버위드 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100949",
+      "title": "오가네캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100511",
+      "title": "우디안캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100433",
+      "title": "별보다글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101381",
+      "title": "히어위고 글램핑&바베큐",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100741",
+      "title": "가평원더풀카라반&글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101130",
+      "title": "덕두글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100681",
+      "title": "올캠프(ALL camp)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100971",
+      "title": "디프라이빗가평 (D. private Gapyeong)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101022",
+      "title": "완주 달빛 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100574",
+      "title": "더뷰인비토",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100369",
+      "title": "포도밸리 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100776",
+      "title": "소나무세상",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100555",
+      "title": "스마일 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100838",
+      "title": "벨캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100635",
+      "title": "풀비치카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101065",
+      "title": "팜스프링 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100483",
+      "title": "테라스527 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100352",
+      "title": "곡성달빛 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100709",
+      "title": "THE쉼오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101225",
+      "title": "하늘숲빌리지글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100980",
+      "title": "오로라 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100970",
+      "title": "다온 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100461",
+      "title": "블루밍 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100617",
+      "title": "오로라",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100875",
+      "title": "금오산 힐링캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101521",
+      "title": "오매기744",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100598",
+      "title": "가보세캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101236",
+      "title": "포레스트 도일",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100963",
+      "title": "솔밭캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100834",
+      "title": "Base Camp",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100610",
+      "title": "하늘구니",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100391",
+      "title": "캠핑플레이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101192",
+      "title": "청도브리즈힐캠핑앤카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101255",
+      "title": "그랜드 파파하우스야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100711",
+      "title": "루체른",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100379",
+      "title": "신박힐링캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100534",
+      "title": "합천 머물당 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101261",
+      "title": "파주 옥돌캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101099",
+      "title": "아름드리 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100590",
+      "title": "라곰",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100591",
+      "title": "야생초마을아미골",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101079",
+      "title": "더 글래드 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101322",
+      "title": "골드 오션 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101184",
+      "title": "비트윈주식회사",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101134",
+      "title": "글래머스글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100344",
+      "title": "숲속에 머물다",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101165",
+      "title": "해그림 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100636",
+      "title": "하이락카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100605",
+      "title": "남해 에덴 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101046",
+      "title": "밀양밸리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100702",
+      "title": "빌리풀램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100501",
+      "title": "남서야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101110",
+      "title": "푸르른 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100701",
+      "title": "캠프 인더숲",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101487",
+      "title": "제니캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100832",
+      "title": "하늘궁 개명연수원 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100395",
+      "title": "가평캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101144",
+      "title": "캠프타임 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101622",
+      "title": "강천산 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101231",
+      "title": "캠프(camp)301",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100616",
+      "title": "잭스캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100785",
+      "title": "포천롯지카라반캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100975",
+      "title": "솔비알 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100576",
+      "title": "보물섬 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101093",
+      "title": "신림스테이캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101252",
+      "title": "캠프빌리지",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101603",
+      "title": "오도치 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100531",
+      "title": "온새미로",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100713",
+      "title": "이스트 몽 블루 카라반 캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100638",
+      "title": "두밀 노천스파 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100438",
+      "title": "알프스펜션 캠핑&글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100689",
+      "title": "돔 아일랜드 304",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101078",
+      "title": "청솔글램핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100749",
+      "title": "한솔 스테이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100769",
+      "title": "오션힐즈 숲속야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100897",
+      "title": "중부",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100397",
+      "title": "레저빌봉산",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100671",
+      "title": "홍천 뜨란 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100588",
+      "title": "더 플래츠 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101609",
+      "title": "포항 서숲 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100993",
+      "title": "미리내캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100577",
+      "title": "오손도손캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100844",
+      "title": "황토하우스 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101118",
+      "title": "라만차의 돈키호테 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100368",
+      "title": "여울카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100925",
+      "title": "백덕산 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100804",
+      "title": "달토 풀 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100777",
+      "title": "선흘리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101072",
+      "title": "가자 GO캠핑 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101301",
+      "title": "간절곶캠프야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101335",
+      "title": "윈드힐글램핑카라반캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101588",
+      "title": "신암저수지 숲속야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100431",
+      "title": "한탄강 카누 글램핑&캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101047",
+      "title": "이루다글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100516",
+      "title": "(주)구들택 겨울숲 지점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100641",
+      "title": "별그리다 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101275",
+      "title": "별빛마루 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100851",
+      "title": "동지화캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100914",
+      "title": "에스이(SE)클럽관광농원야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100696",
+      "title": "잭슨글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101121",
+      "title": "베르아델 승마클럽",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100793",
+      "title": "귀촌 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100437",
+      "title": "485캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100603",
+      "title": "청정 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100569",
+      "title": "해목글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102170",
+      "title": "쉼오지캠프캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100978",
+      "title": "마니또 오토캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100621",
+      "title": "하소담캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100512",
+      "title": "일루 글램핑 스파",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100792",
+      "title": "새말캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101092",
+      "title": "인더밸리",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100877",
+      "title": "토함산 마이웨이 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101070",
+      "title": "문장대 사계절캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101402",
+      "title": "스테이현 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100502",
+      "title": "알프스캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101024",
+      "title": "강화 솔비야 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101246",
+      "title": "DS Camp 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100915",
+      "title": "선셋코스트",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100928",
+      "title": "더멍스테이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100962",
+      "title": "인터뷰카페",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100967",
+      "title": "이스턴모스트캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100556",
+      "title": "산산캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101088",
+      "title": "금동휴양림캠프3",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100398",
+      "title": "반딧불이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100722",
+      "title": "GO(지오)글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100487",
+      "title": "지리산둥지 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101257",
+      "title": "모아이 캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100328",
+      "title": "한천관광농원야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101234",
+      "title": "한코관광농원야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100404",
+      "title": "엣더몬",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100857",
+      "title": "숲속의 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101179",
+      "title": "오도산 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100837",
+      "title": "감동스테이캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101111",
+      "title": "달숨 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100965",
+      "title": "청우재 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100921",
+      "title": "제천 클라우드글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100505",
+      "title": "토우마루캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101453",
+      "title": "패밀리파크 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101312",
+      "title": "수타사 힐링 캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101020",
+      "title": "에코이글루",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100291",
+      "title": "썬오브글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101460",
+      "title": "바이올린글램핑&카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100856",
+      "title": "산마을글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100814",
+      "title": "하버드카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100775",
+      "title": "그로브",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101133",
+      "title": "캠핑7604",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100906",
+      "title": "산마을 풍경",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101418",
+      "title": "우드로더 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101367",
+      "title": "더 클라우드",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101448",
+      "title": "법흥계곡캠핑오늘",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101002",
+      "title": "행운캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101328",
+      "title": "달빛그릴캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101361",
+      "title": "서천 힐링 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101705",
+      "title": "장성 더숲 캠핑&글램핑(바베큐)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101464",
+      "title": "어게인 스쿨",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101199",
+      "title": "솔솔리조트",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "100563",
+      "title": "봉구 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101180",
+      "title": "산으로간 캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101223",
+      "title": "바다풍경관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101245",
+      "title": "캠핑포유야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101774",
+      "title": "비원 바베큐&캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101031",
+      "title": "(주)소풍앤리조트",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101406",
+      "title": "여우별꽃캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101171",
+      "title": "㈜어메이징캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101623",
+      "title": "단양 글램핑&펜션",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101433",
+      "title": "모두의 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101379",
+      "title": "난지섬 쭈꾸미 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101155",
+      "title": "이 밤",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101289",
+      "title": "CAMP699",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101295",
+      "title": "테라피크닉",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101346",
+      "title": "밀양 도래재 자연휴양림 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101449",
+      "title": "숲속도마치계곡캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101420",
+      "title": "어반파크 캠핑장&바베큐",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101697",
+      "title": "따봄스테이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101241",
+      "title": "산타 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101233",
+      "title": "육백캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101387",
+      "title": "럼버잭 캠핑 1지구",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101296",
+      "title": "주식회사 바비큐팩토리 가수원점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101544",
+      "title": "오캄캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101405",
+      "title": "지구별캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101672",
+      "title": "달마당 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101553",
+      "title": "캠프그라운드 화우",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101579",
+      "title": "코튼 글램핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101213",
+      "title": "스마트락(주)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101282",
+      "title": "잉글랜드 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101457",
+      "title": "서울승마힐링캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101203",
+      "title": "송림 힐링캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101292",
+      "title": "은하수 리조트",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101113",
+      "title": "수룡캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101396",
+      "title": "망고땡 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101560",
+      "title": "마운틴뷰 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101563",
+      "title": "어도숲 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101472",
+      "title": "위고고 제천점",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101259",
+      "title": "석병관광농원 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101452",
+      "title": "자연과 숲",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101306",
+      "title": "오산야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101354",
+      "title": "봄이오는 캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101232",
+      "title": "탐선골캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101262",
+      "title": "규니네 캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101243",
+      "title": "딩동댕캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101340",
+      "title": "그린바움캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101599",
+      "title": "화장산 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101190",
+      "title": "돈키호테캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101667",
+      "title": "농다리캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101469",
+      "title": "스테이 107",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101350",
+      "title": "짐스토리",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101309",
+      "title": "서정카라반펜션",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101154",
+      "title": "빈투어 주식회사",
       "reason": "HTTP 429"
     },
     {
@@ -4502,8 +6112,18 @@
       "reason": "HTTP 429"
     },
     {
+      "id": "101286",
+      "title": "백룡야영장",
+      "reason": "HTTP 429"
+    },
+    {
       "id": "101189",
       "title": "다올 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "101660",
+      "title": "바다노을 캠핑장",
       "reason": "HTTP 429"
     },
     {
@@ -4517,68 +6137,8 @@
       "reason": "HTTP 429"
     },
     {
-      "id": "101660",
-      "title": "바다노을 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
       "id": "101277",
       "title": "더힐글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101204",
-      "title": "백설기(baek-seolgi)캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101830",
-      "title": "화성기천캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101273",
-      "title": "가는골그린캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101391",
-      "title": "인제나들목캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101299",
-      "title": "글램탐다오",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101298",
-      "title": "바글바글 글램핑, 바글바글 바베큐",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101483",
-      "title": "금산 뮤지엄B캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101715",
-      "title": "신불산 베이스캠프 관광농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101272",
-      "title": "내공리700",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101337",
-      "title": "80포레스트카라반캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101569",
-      "title": "미로나라정원 글램핑장",
       "reason": "HTTP 429"
     },
     {
@@ -4587,884 +6147,29 @@
       "reason": "HTTP 429"
     },
     {
-      "id": "101399",
-      "title": "스윗피크닉",
+      "id": "101830",
+      "title": "화성기천캠핑장",
       "reason": "HTTP 429"
     },
     {
-      "id": "101415",
-      "title": "제이와이카라반캠핑장",
+      "id": "101642",
+      "title": "휴정원글램핑",
       "reason": "HTTP 429"
     },
     {
-      "id": "101585",
-      "title": "오오유캠핑",
+      "id": "101578",
+      "title": "팜데이",
       "reason": "HTTP 429"
     },
     {
-      "id": "101726",
-      "title": "양주 구암 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101550",
-      "title": "조이포레",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101673",
-      "title": "휘게캠피크",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101480",
-      "title": "참새둥지야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101504",
-      "title": "코티지 캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101366",
-      "title": "야단법석",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101557",
-      "title": "웅포야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101307",
-      "title": "강별캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "100723",
-      "title": "그라디언트",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101353",
-      "title": "연꽃빌리지 관광농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101601",
-      "title": "파주발랑캠핑타운",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101392",
-      "title": "조은캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101434",
-      "title": "포애뜰 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101776",
-      "title": "용인 에버베이카라반",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101474",
-      "title": "곡식정원(관광농원)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101665",
-      "title": "섶마리농촌체험 휴양마을",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101463",
-      "title": "가평운악카라반파크",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101602",
-      "title": "더쉼 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101380",
-      "title": "가평은하수카라반캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101575",
-      "title": "남파랑캠핑장&스테이",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101467",
-      "title": "필리가 캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102243",
-      "title": "사계풀포레스트",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101400",
-      "title": "숲내음에 머물다",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101525",
-      "title": "리아띠캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101304",
-      "title": "지리산길섶 솔숲야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101219",
-      "title": "어게인캠핑B",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101451",
-      "title": "맑을 청",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101200",
-      "title": "엘지 오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101519",
-      "title": "너아라 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101431",
-      "title": "캠피언 카라반 글램핑 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101782",
-      "title": "인북천 물빛테마공원 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101775",
-      "title": "캠프운악Hi",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101294",
-      "title": "힐링빌리지 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101586",
-      "title": "메리글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101966",
-      "title": "아미힐(ami hill)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101320",
-      "title": "계곡에풍덩펜션캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101495",
-      "title": "거목 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101276",
-      "title": "지파크 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101425",
-      "title": "더 스타일",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "100519",
-      "title": "옹암해수욕장 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101417",
-      "title": "모든날오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101729",
-      "title": "글램365 가평글램핑카라반",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101393",
-      "title": "노을빛바다 캠핑장B",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101347",
-      "title": "블루밍 캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101450",
-      "title": "피구지 관광농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101543",
-      "title": "은하수별빛마을",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101270",
-      "title": "가따캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101559",
-      "title": "캠핑노리",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101414",
-      "title": "르벙쓸레브",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101240",
-      "title": "일칠일관광농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101641",
-      "title": "파주 성수캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101300",
-      "title": "머물곶",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101501",
-      "title": "도깨비캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101352",
-      "title": "경주 다다 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101846",
-      "title": "블루모어 글램핑 리조트",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101157",
-      "title": "산수향 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101303",
-      "title": "애플망고",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101610",
-      "title": "사천파인트리캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101640",
-      "title": "세이지힐 패밀리캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101648",
-      "title": "캠프 해놀",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101538",
-      "title": "H camping",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101429",
-      "title": "글램핑 더마루",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101325",
-      "title": "가화 2372 카라반글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101584",
-      "title": "방산면 송현리 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101564",
-      "title": "송현 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101577",
-      "title": "산오마켓",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101194",
-      "title": "히든밸리 춘천",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101358",
-      "title": "랜드글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101446",
-      "title": "화봉캠핑클럽",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101324",
-      "title": "김원장캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101545",
-      "title": "때뿌루해수욕장 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101293",
-      "title": "지리산 콤마 612",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101388",
-      "title": "돌담캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101443",
-      "title": "일랑일랑 애견캠핑 인제주",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101421",
-      "title": "충주 알프스 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101220",
-      "title": "어게인캠핑C",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101238",
-      "title": "숲속다람쥐 캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101385",
-      "title": "캠프 아리울",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101668",
-      "title": "거창한 밤 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101536",
-      "title": "산정호수 맑은물캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101751",
-      "title": "부라보캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101308",
-      "title": "하월 오토캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101302",
-      "title": "메종야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101334",
-      "title": "린하우스",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101486",
-      "title": "더아리웃집 모롱공간",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101743",
-      "title": "다옴 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101698",
-      "title": "화랑 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101732",
-      "title": "라바돔 힐링타운",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102308",
-      "title": "빛고을농촌테마공원 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101731",
-      "title": "아르르하우스",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101831",
-      "title": "해핑 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "2837",
-      "title": "진위천유원지 자동차야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102138",
-      "title": "아름다운 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101759",
-      "title": "캠핑요기야",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101800",
-      "title": "(주)궁평해윰캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "7272",
-      "title": "우성낚시&캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101767",
-      "title": "제임스글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101736",
-      "title": "청솔캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101766",
-      "title": "글램포레 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102323",
-      "title": "궁평 오솔로 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101816",
-      "title": "서두물야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101883",
-      "title": "오수의견 국민여가캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101814",
-      "title": "스므나리 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101756",
-      "title": "스테이펀 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101891",
-      "title": "동화힐링캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101688",
-      "title": "바우어 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101825",
-      "title": "루트113 베이스캠프",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101852",
-      "title": "주식회사 풀싸이드",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101695",
-      "title": "캠프온 오토캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102294",
-      "title": "상동 숲속야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102011",
-      "title": "용오름밸리 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101777",
-      "title": "산과 벗 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101741",
-      "title": "너우리 캠핑농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101815",
-      "title": "해간도카라반",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101784",
-      "title": "계절감각글램핑엔카라반",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101801",
-      "title": "올라봄 캠크닉",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101706",
-      "title": "음성농촌관광농원(농업회사법인 하나주식회사)",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101735",
-      "title": "삼인산밸리캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101850",
-      "title": "구시포 풀빌라&글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101805",
-      "title": "도프앙 캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101716",
-      "title": "언덕침소캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101818",
-      "title": "농업회사법인 유한회사 여산보리수",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101901",
-      "title": "강화 물미 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101973",
-      "title": "고성동화캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101861",
-      "title": "영주시 여우골 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101791",
-      "title": "해든",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101727",
-      "title": "산음 해피데이 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101889",
-      "title": "사량도 대항해수욕장 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102038",
-      "title": "수안보 동그라미 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101848",
-      "title": "오후애캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101707",
-      "title": "세모",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101886",
-      "title": "홈사리캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101719",
-      "title": "포레스테이",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101789",
-      "title": "구이PICK",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101734",
-      "title": "루미너스글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101738",
-      "title": "휴파티",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101946",
-      "title": "부곡허브농원캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101851",
-      "title": "성주 LOG 캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101867",
-      "title": "하냥살이 낙화놀이",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101745",
-      "title": "금도끼캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101742",
-      "title": "브라운",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101876",
-      "title": "별빛대가야캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101909",
-      "title": "어썸 카라반 리조트",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101780",
-      "title": "수대울 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101806",
-      "title": "라일락 관광농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101840",
-      "title": "페르마타",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102150",
-      "title": "레인보우 관광농원 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101880",
-      "title": "여우별 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101902",
-      "title": "의성단밀숲속야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101828",
-      "title": "청산캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101754",
-      "title": "캐스트라글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102008",
-      "title": "고슬로우 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101744",
-      "title": "호두마루 캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101804",
-      "title": "제주인포항 개별 수영장 카라반",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101807",
-      "title": "늘 푸른 사랑농원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101790",
-      "title": "잔디마당 자동차 야영장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101762",
-      "title": "바보온달 리조트",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101803",
-      "title": "온온",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101794",
-      "title": "내포레글램핑캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101836",
-      "title": "가야산뷰관광농원캠핑장",
+      "id": "101541",
+      "title": "캠핑산 야영장",
       "reason": "HTTP 429"
     },
     {
       "id": "101722",
       "title": "계룡산두꺼비",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101783",
-      "title": "자연의꿈2",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101989",
-      "title": "괴산별빛아래 글램핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101833",
-      "title": "마차박물관 어린이체험 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102002",
-      "title": "새와참새 수목정원",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101862",
-      "title": "그때 그 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101863",
-      "title": "광백레이크 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101808",
-      "title": "닻별 캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101788",
-      "title": "별의바다 조동캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101845",
-      "title": "담터 휴 글램핑&캠핑",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101858",
-      "title": "평창오렌지캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "101971",
-      "title": "아늑캠핑장",
-      "reason": "HTTP 429"
-    },
-    {
-      "id": "102017",
-      "title": "가평글램핑 온수풀 오아시스 520",
-      "reason": "HTTP 429"
+      "reason": "목록·상세 주소 불일치"
     },
     {
       "id": "101945",
@@ -5487,9 +6192,264 @@
       "reason": "목록·상세 주소 불일치"
     },
     {
+      "id": "102345",
+      "title": "블루아 캠핑&글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102273",
+      "title": "그레이스톤 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102372",
+      "title": "멍뭉777",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102329",
+      "title": "해담마을 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102350",
+      "title": "엠포레 캠핑스테이",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102353",
+      "title": "영지 캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102357",
+      "title": "에코 그린필드",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102282",
+      "title": "신선마을휴양지캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102365",
+      "title": "두물별 관광농원 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102339",
+      "title": "산인 숲안 관광공원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102371",
+      "title": "7함대 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102262",
+      "title": "토교힐링파크",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102293",
+      "title": "유토",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102290",
+      "title": "도마령캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102356",
+      "title": "추억만들기",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102374",
+      "title": "뷰66캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102297",
+      "title": "광덕캠프닉",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102341",
+      "title": "숲앤캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102369",
+      "title": "솔담골 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102281",
+      "title": "캠프리조트 리포비치",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102342",
+      "title": "도심",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102333",
+      "title": "파주 더피스 글램핑앤오토캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102320",
+      "title": "용담 813",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102362",
+      "title": "루미테라 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102325",
+      "title": "득심계(得心溪)",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102313",
+      "title": "강화바다캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102367",
+      "title": "내산별빛캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102376",
+      "title": "문수솔밭캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102310",
+      "title": "캠프앤디",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102327",
+      "title": "무진캠핑장식당",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102321",
+      "title": "화당스테이 캠프",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102360",
+      "title": "운악골 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102332",
+      "title": "영남알프스팬션 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102381",
+      "title": "파운더스홀 관광농원",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102326",
+      "title": "파인클라우드 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102287",
+      "title": "햇살숲 오토 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102314",
+      "title": "테마캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102359",
+      "title": "강촌IC 힐링캠프",
+      "reason": "HTTP 429"
+    },
+    {
       "id": "102306",
       "title": "한단디한방테마관광농원",
-      "reason": "국내 좌표 확인 실패"
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102375",
+      "title": "화석정 캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102379",
+      "title": "보물섬 카라반",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102336",
+      "title": "노스센티넬",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102328",
+      "title": "별헤움글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102358",
+      "title": "호스피탤러티인터내셔널 유한회사",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102373",
+      "title": "코코캠프 제주",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102382",
+      "title": "아이힐캠핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102384",
+      "title": "왜목 석문산 야영장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102386",
+      "title": "여항꼴짝캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102385",
+      "title": "캠프투나잇",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102388",
+      "title": "저맘때 글램핑",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102383",
+      "title": "제이제이캠핑장",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "102396",
+      "title": "오롯이",
+      "reason": "HTTP 429"
     },
     {
       "id": "102393",
