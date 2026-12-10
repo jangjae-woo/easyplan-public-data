@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T06:16:15.176Z",
+  "checkedAt": "2026-12-10T10:22:33.777Z",
   "candidates": [
     {
       "videoId": "Vlzn-egT5w8",
@@ -5918,26 +5918,6 @@
       "status": "장소·출연자 확인 대기"
     },
     {
-      "channelId": "UCl23-Cci_SMqyGXE1T_LYUg",
-      "status": "새 영상 조회 실패"
-    },
-    {
-      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
-      "status": "새 영상 조회 실패"
-    },
-    {
-      "channelId": "UCYdUe6y0F8TQS6siNVS7QMw",
-      "status": "새 영상 조회 실패"
-    },
-    {
-      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
-      "status": "새 영상 조회 실패"
-    },
-    {
-      "channelId": "UC4ZA57iJrf73bJlApKFeLRw",
-      "status": "새 영상 조회 실패"
-    },
-    {
       "videoId": "BOHGhZrQrgQ",
       "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
       "url": "https://www.youtube.com/watch?v=BOHGhZrQrgQ",
@@ -5962,20 +5942,310 @@
       "status": "장소·출연자 확인 대기"
     },
     {
+      "videoId": "ejOBdRfpJT4",
+      "channelId": "UCl23-Cci_SMqyGXE1T_LYUg",
+      "url": "https://www.youtube.com/watch?v=ejOBdRfpJT4",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "s8KviasKb38",
+      "channelId": "UCl23-Cci_SMqyGXE1T_LYUg",
+      "url": "https://www.youtube.com/watch?v=s8KviasKb38",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "vmYy0x-y64k",
+      "channelId": "UCl23-Cci_SMqyGXE1T_LYUg",
+      "url": "https://www.youtube.com/watch?v=vmYy0x-y64k",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "ZCkxo0DUgFY",
+      "channelId": "UCl23-Cci_SMqyGXE1T_LYUg",
+      "url": "https://www.youtube.com/watch?v=ZCkxo0DUgFY",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "ai8FGlQ0ZPk",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=ai8FGlQ0ZPk",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "tMuC09lG7h8",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=tMuC09lG7h8",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "HouOyKYOsWc",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=HouOyKYOsWc",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "GgyusDEbV2w",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=GgyusDEbV2w",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "ndUy8Acs364",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=ndUy8Acs364",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "jdTitIVhbVc",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=jdTitIVhbVc",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "bhAtZTjEID4",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=bhAtZTjEID4",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "zxIKXBnQHMk",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=zxIKXBnQHMk",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "GAO7cbPiyYc",
+      "channelId": "UCgiO7Kxib0SZEG0DoeuBkdQ",
+      "url": "https://www.youtube.com/watch?v=GAO7cbPiyYc",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "MVa7hJKkdXg",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=MVa7hJKkdXg",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "DewtDv5qJKw",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=DewtDv5qJKw",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "gdBzRYON6KI",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=gdBzRYON6KI",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "CSON4zVr9eI",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=CSON4zVr9eI",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "7DjOPUn96DA",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=7DjOPUn96DA",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "EZgK6TkZiBU",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=EZgK6TkZiBU",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "4PESNXZC8nE",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=4PESNXZC8nE",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "Ji3vdLXarl4",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=Ji3vdLXarl4",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "kZVRhx-P5So",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=kZVRhx-P5So",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "Pv_x8Qa3WMY",
+      "channelId": "UCiwQRG2sCcfjKkgxMEdJGPg",
+      "url": "https://www.youtube.com/watch?v=Pv_x8Qa3WMY",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "hqQ6-A0KvC4",
+      "channelId": "UC4ZA57iJrf73bJlApKFeLRw",
+      "url": "https://www.youtube.com/watch?v=hqQ6-A0KvC4",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "TqVwJrTu8dk",
+      "channelId": "UC4ZA57iJrf73bJlApKFeLRw",
+      "url": "https://www.youtube.com/watch?v=TqVwJrTu8dk",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "Q_bAipA5_jo",
+      "channelId": "UC4ZA57iJrf73bJlApKFeLRw",
+      "url": "https://www.youtube.com/watch?v=Q_bAipA5_jo",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "QDqGR-j65wU",
+      "channelId": "UC4ZA57iJrf73bJlApKFeLRw",
+      "url": "https://www.youtube.com/watch?v=QDqGR-j65wU",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "4SkKpGRQ5Pg",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=4SkKpGRQ5Pg",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "0lLwli7EHiM",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=0lLwli7EHiM",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "G4sz7L07Il4",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=G4sz7L07Il4",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "t8WXE-1GgcI",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=t8WXE-1GgcI",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "gI10pLsrY-8",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=gI10pLsrY-8",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "t_RFLu7CQ-g",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=t_RFLu7CQ-g",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "0WL-raPiSL8",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=0WL-raPiSL8",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "wrPz-erbIaQ",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
+      "url": "https://www.youtube.com/watch?v=wrPz-erbIaQ",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "xKb_0Gd69rk",
       "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
-      "status": "새 영상 조회 실패"
+      "url": "https://www.youtube.com/watch?v=xKb_0Gd69rk",
+      "status": "장소·출연자 확인 대기"
     },
     {
-      "channelId": "UCw5X6yzXwIcaSzJAQsL69Ug",
-      "status": "새 영상 조회 실패"
+      "videoId": "gT7VaYTuKYI",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=gT7VaYTuKYI",
+      "status": "장소·출연자 확인 대기"
     },
     {
+      "videoId": "VsFpxAenvo4",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=VsFpxAenvo4",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "4YAbcThB_4g",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=4YAbcThB_4g",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "_sHB9i4HQyE",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=_sHB9i4HQyE",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "TbYeRlS1ob4",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=TbYeRlS1ob4",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "-nIxBQBaeDM",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=-nIxBQBaeDM",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "wbJuCcb1MH8",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=wbJuCcb1MH8",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "MxgKzPUW4EM",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=MxgKzPUW4EM",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "z9HtDsbfoVs",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=z9HtDsbfoVs",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "u4CKAuDlRIc",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=u4CKAuDlRIc",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "dWYjS3oPIuk",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=dWYjS3oPIuk",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "suujngHGnWo",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=suujngHGnWo",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "Sx1jJeBSpjs",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=Sx1jJeBSpjs",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "7YqQ0KNev2g",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
+      "url": "https://www.youtube.com/watch?v=7YqQ0KNev2g",
+      "status": "장소·출연자 확인 대기"
+    },
+    {
+      "videoId": "bY17sHRPNU8",
       "channelId": "UCoc4GqwXn6ORvfZXu2JFJlg",
-      "status": "새 영상 조회 실패"
-    },
-    {
-      "channelId": "UCv_LOMb4aleZaOV2aAlGHbQ",
-      "status": "새 영상 조회 실패"
+      "url": "https://www.youtube.com/watch?v=bY17sHRPNU8",
+      "status": "장소·출연자 확인 대기"
     }
   ]
 }
